@@ -1,0 +1,15 @@
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\obj\Debug\Presentacion.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\obj\Debug\Implementacion.Form1.resources
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\obj\Debug\Implementacion.Properties.Resources.resources
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\obj\Debug\Presentacion.csproj.GenerateResource.cache
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\obj\Debug\Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\bin\Debug\Implementacion.exe.config
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\bin\Debug\Implementacion.exe
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\bin\Debug\Implementacion.pdb
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\bin\Debug\Dominio.dll
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\bin\Debug\Negocio.dll
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\bin\Debug\Dominio.pdb
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\bin\Debug\Negocio.pdb
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\obj\Debug\Presenta.BC77CD05.Up2Date
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\obj\Debug\Implementacion.exe
+C:\Users\Lucas\source\repos\TPFinalNivel2_Rivero\Implementacion\obj\Debug\Implementacion.pdb
